@@ -10,8 +10,8 @@ from readme_generator.utils.markdown import clean_markdown_output
 
 class ReleaseNotesState(BaseModel):
     repo_path: str = ""
-    compare_branch: str = "prod"
-    base_branch: str = "stage"
+    compare_branch: str = "dev"
+    base_branch: str = "main"
     git_changes: str = ""
     sample_release_note: str = ""
     final_release_note: str = ""
